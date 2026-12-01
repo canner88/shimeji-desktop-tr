@@ -14,6 +14,12 @@ It also contains:
 * Proper DPI scaling
 * and a lot more that I don't have the energy to list.
 
+## Turkish localization
+
+This fork adds `conf/language_tr.properties`, a complete Turkish translation (223 keys), and a `Türkçe` entry in the
+language menu of the tray icon. To use it, pick `Türkçe` from that menu, or set `Language=tr-TR` in
+`conf/settings.properties`.
+
 I have also switched the project from Ant to Maven, and ported the `launch4j.xml` file from the original Shimeji to the
 Launch4j Maven Plugin.
 
