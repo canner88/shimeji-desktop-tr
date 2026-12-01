@@ -50,6 +50,8 @@ public class TrayMenuPanel extends javax.swing.JPanel implements Localizable {
 
     private static final Locale VIETNAM = Locale.forLanguageTag("vi-VN");
 
+    private static final Locale TURKEY = Locale.forLanguageTag("tr-TR");
+
     /**
      * Whether the system tray is being used.
      * If {@code true}, the menu will be disposed after one of its options has been pressed.
@@ -191,6 +193,8 @@ public class TrayMenuPanel extends javax.swing.JPanel implements Localizable {
             itmKorean.setSelected(true);
         } else if (locale.equals(Locale.JAPAN)) {
             itmJapanese.setSelected(true);
+        } else if (locale.equals(TURKEY)) {
+            itmTurkish.setSelected(true);
         }
     }
 
@@ -251,6 +255,7 @@ public class TrayMenuPanel extends javax.swing.JPanel implements Localizable {
         itmChineseTraditional = new javax.swing.JCheckBoxMenuItem();
         itmKorean = new javax.swing.JCheckBoxMenuItem();
         itmJapanese = new javax.swing.JCheckBoxMenuItem();
+        itmTurkish = new javax.swing.JCheckBoxMenuItem();
         grpLanguage = new javax.swing.ButtonGroup();
         btnCallShimeji = new javax.swing.JButton();
         btnFollowCursor = new javax.swing.JButton();
@@ -421,6 +426,11 @@ public class TrayMenuPanel extends javax.swing.JPanel implements Localizable {
         itmJapanese.setText("日本語");
         itmJapanese.addActionListener(this::itmJapaneseActionPerformed);
         languagePopup.add(itmJapanese);
+
+        grpLanguage.add(itmTurkish);
+        itmTurkish.setText("Türkçe");
+        itmTurkish.addActionListener(this::itmTurkishActionPerformed);
+        languagePopup.add(itmTurkish);
 
         setBorder(javax.swing.BorderFactory.createEmptyBorder(12, 5, 12, 5));
         setLayout(new java.awt.GridBagLayout());
@@ -916,6 +926,10 @@ public class TrayMenuPanel extends javax.swing.JPanel implements Localizable {
         updateLocale(Locale.JAPAN);
     }//GEN-LAST:event_itmJapaneseActionPerformed
 
+    private void itmTurkishActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_itmTurkishActionPerformed
+        updateLocale(TURKEY);
+    }//GEN-LAST:event_itmTurkishActionPerformed
+
     private void btnPauseAllActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnPauseAllActionPerformed
         Main.getInstance().getManager().togglePauseAll();
         // Update the pause text on the EDT after the manager executes the above task
@@ -1003,6 +1017,7 @@ public class TrayMenuPanel extends javax.swing.JPanel implements Localizable {
     private javax.swing.JCheckBoxMenuItem itmGerman;
     private javax.swing.JCheckBoxMenuItem itmItalian;
     private javax.swing.JCheckBoxMenuItem itmJapanese;
+    private javax.swing.JCheckBoxMenuItem itmTurkish;
     private javax.swing.JCheckBoxMenuItem itmKorean;
     private javax.swing.JCheckBoxMenuItem itmPolish;
     private javax.swing.JCheckBoxMenuItem itmPortuguese;
