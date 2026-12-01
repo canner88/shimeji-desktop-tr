@@ -1,162 +1,163 @@
 Shimeji-ee: Shimeji English Enhanced
 
-Shimeji-ee is a desktop mascot for Windows, macOS, and Linux that freely wanders and plays around the screen. The mascot
-is very configurable; its actions are defined through XML and its animations/images can be (painstakingly) customized.
-Shimeji was originally created by Yuki Yamada of Group Finity. This branch of the original Shimeji project not only
-translates the program/source to English, but adds additional enhancements to Shimeji by Kilkakon and other members of
-the community.
+Shimeji-ee, Windows, macOS ve Linux için ekranda serbestçe dolaşan ve oynayan bir masaüstü maskotudur. Maskot son
+derece yapılandırılabilir; eylemleri XML ile tanımlanır, animasyonları ve görselleri (epey zahmetle) özelleştirilebilir.
+Shimeji ilk olarak Group Finity bünyesinde Yuki Yamada tarafından geliştirildi. Orijinal Shimeji projesinin bu dalı
+yalnızca programı ve kaynak kodu İngilizceye çevirmekle kalmaz, aynı zamanda Kilkakon ve topluluktaki diğer üyelerin
+katkılarıyla Shimeji'ye ek iyileştirmeler getirir.
 
-==== Contents ====
+(İngilizce aslı: readme.en.txt)
 
-1. Links
-2. Requirements
-3. How to Start
-4. Basic Configuration
-5. Advanced Configuration
-6. How to Quit
-7. How to Uninstall
-8. Licensing
-9. Trouble Shooting
+==== İçindekiler ====
 
-==== Links ====
+1. Bağlantılar
+2. Gereksinimler
+3. Nasıl Başlatılır
+4. Temel Yapılandırma
+5. Gelişmiş Yapılandırma
+6. Nasıl Kapatılır
+7. Nasıl Kaldırılır
+8. Lisans
+9. Sorun Giderme
 
-* DalekCraft's Shimeji repository: https://github.com/DalekCraft2/Shimeji-Desktop
-* Kilkakon's Shimeji homepage: https://kilkakon.com/shimeji/
-* linux-shimeji repository: https://github.com/asdfman/linux-shimeji
-* shimeji4mac repository: https://github.com/nonowarn/shimeji4mac
-* ShimejiEE-cross-platform repository: https://github.com/LavenderSnek/ShimejiEE-cross-platform
-* Shimeji-ee homepage: https://code.google.com/archive/p/shimeji-ee/
-* Shimeji homepage (archive): https://web.archive.org/web/20160901003054/http://www.group-finity.com/Shimeji/
-* Shimeji mirror download: https://www.vector.co.jp/soft/winnt/amuse/se476479.html
+==== Bağlantılar ====
 
-==== Requirements ====
+* DalekCraft'in Shimeji deposu: https://github.com/DalekCraft2/Shimeji-Desktop
+* Kilkakon'un Shimeji sayfası: https://kilkakon.com/shimeji/
+* linux-shimeji deposu: https://github.com/asdfman/linux-shimeji
+* shimeji4mac deposu: https://github.com/nonowarn/shimeji4mac
+* ShimejiEE-cross-platform deposu: https://github.com/LavenderSnek/ShimejiEE-cross-platform
+* Shimeji-ee sayfası: https://code.google.com/archive/p/shimeji-ee/
+* Shimeji sayfası (arşiv): https://web.archive.org/web/20160901003054/http://www.group-finity.com/Shimeji/
+* Shimeji ayna indirmesi: https://www.vector.co.jp/soft/winnt/amuse/se476479.html
 
-* Windows Vista or newer / macOS / Linux (X11)
-* Java 25 or newer
+==== Gereksinimler ====
 
-==== How to Start ====
+* Windows Vista veya üzeri / macOS / Linux (X11)
+* Java 25 veya üzeri
 
-1. Open the Shimeji-ee JAR file ("Shimeji-ee.jar").
-    * On Windows, you can alternatively open "Shimeji-ee.exe".
-    * On macOS/Linux, you can alternatively open "Shimeji-ee".
-2. Right-click the tray icon for general options.
-3. Right-click a Shimeji for options relating to it.
+==== Nasıl Başlatılır ====
 
-For a tutorial on how to get Shimeji running, watch this video: https://www.youtube.com/watch?v=S7fPCGh5xxo
+1. Shimeji-ee JAR dosyasını açın ("Shimeji-ee.jar").
+    * Windows'ta alternatif olarak "Shimeji-ee.exe" dosyasını açabilirsiniz.
+    * macOS/Linux'ta alternatif olarak "Shimeji-ee" dosyasını açabilirsiniz.
+2. Genel seçenekler için tepsi simgesine sağ tıklayın.
+3. O maskota özel seçenekler için Shimeji'ye sağ tıklayın.
 
-You can also watch the FAQ if you encounter problems: https://www.youtube.com/watch?v=A1y9C1Vbn6Q
+Shimeji'yi çalıştırmayı öğreten bir anlatım için bu videoyu izleyin: https://www.youtube.com/watch?v=S7fPCGh5xxo
 
-You can also join Kilkakon's Discord server: https://discord.gg/dcJGAn3
+Sorun yaşarsanız SSS videosuna da bakabilirsiniz: https://www.youtube.com/watch?v=A1y9C1Vbn6Q
 
-==== Basic Configuration ====
+Kilkakon'un Discord sunucusuna da katılabilirsiniz: https://discord.gg/dcJGAn3
 
-If you want multiple Shimeji types, you must have multiple image sets. Basically, you put different folders with the
-correct Shimeji images under the img directory.
+==== Temel Yapılandırma ====
 
-For example, if you want to add, say, a new Batman Shimeji:
+Birden fazla Shimeji türü istiyorsanız birden fazla görsel setine ihtiyacınız var. Temel olarak, doğru Shimeji
+görsellerini içeren farklı klasörleri img dizininin altına koyarsınız.
 
-1. Create an img/Batman folder.
-2. You must have an image set that mimics the contents of img/Shimeji. Create and put new versions of shime1.png -
-   shime46.png (with Batman images, of course) in the img/Batman folder. The filenames must be the same as the
-   img/Shimeji files. Refer to img/Shimeji for the proper character positions.
-3. Start Shimeji-ee. Now Shimeji and Batman will drop. Right-click Batman to perform Batman specific options. Pressing
-   "Call Shimeji" in the tray icon will randomly create and add either Shimeji or Batman.
+Örneğin yeni bir Batman Shimeji eklemek istiyorsanız:
 
-When Shimeji-ee starts, one Shimeji for every image set in the img folder will be created. If you have too many image
-sets, a lot of your computer's memory will be used... so be careful.
+1. Bir img/Batman klasörü oluşturun.
+2. img/Shimeji içeriğini taklit eden bir görsel setiniz olmalı. shime1.png - shime46.png dosyalarının yeni sürümlerini
+   (elbette Batman görselleriyle) img/Batman klasörüne koyun. Dosya adları img/Shimeji içindekilerle aynı olmalı.
+   Karakter konumları için img/Shimeji klasörüne bakın.
+3. Shimeji-ee'yi başlatın. Artık hem Shimeji hem Batman düşecek. Batman'e özel seçenekler için Batman'e sağ tıklayın.
+   Tepsi simgesindeki "Shimeji Çağır" rastgele Shimeji veya Batman oluşturup ekler.
 
-Shimeji-ee will ignore all the image sets that are in the img/unused folder, so you can hide image sets in there. There
-is also a tool, Image Set Chooser, that will let you select image sets at run time. It remembers previous options via
-the conf/settings.properties file. Don't choose too many at once.
+Shimeji-ee başladığında img klasöründeki her görsel seti için bir Shimeji oluşturulur. Çok fazla görsel setiniz varsa
+bilgisayarınızın belleği ciddi ölçüde kullanılır... yani dikkatli olun.
 
-For more information, read through the configuration files in conf/. Most options are somewhat complicated, but it's
-not too hard to limit the total number of Shimeji or to turn off certain behaviors (hint: set frequency to 0).
+Shimeji-ee img/unused klasöründeki tüm görsel setlerini yok sayar, böylece setleri orada saklayabilirsiniz. Çalışma
+anında görsel seti seçmenizi sağlayan Görsel Seti Seçici adlı bir araç da vardır. Önceki seçimleri
+conf/settings.properties dosyası üzerinden hatırlar. Aynı anda çok fazla set seçmeyin.
 
-==== Advanced Configuration ====
+Daha fazla bilgi için conf/ içindeki yapılandırma dosyalarını okuyun. Seçeneklerin çoğu biraz karmaşıktır, ancak toplam
+Shimeji sayısını sınırlamak veya belirli davranışları kapatmak zor değildir (ipucu: frekansı 0 yapın).
 
-All configuration files are located in the conf folders. In general, none of these should need to be touched.
+==== Gelişmiş Yapılandırma ====
 
-The logging.properties file defines how logging errors is done.
+Tüm yapılandırma dosyaları conf klasörlerindedir. Genelde bunlara dokunmanız gerekmez.
 
-The actions.xml file specifies the different actions Shimeji can do. When listing images, only include the file name.
-More detail on this file will hopefully be added later.
+logging.properties dosyası hata günlüklemesinin nasıl yapılacağını tanımlar.
 
-The behaviors.xml file specifies when Shimeji performs each action. More detail on this file will hopefully be added
-later.
+actions.xml dosyası Shimeji'nin yapabileceği farklı eylemleri belirtir. Görselleri listelerken yalnızca dosya adını
+yazın. Bu dosya hakkında daha fazla ayrıntı umarız ileride eklenir.
 
-The settings.properties file details which Shimeji are active as well as the windows with which they can interact. These
-settings can be changed using the program itself.
+behaviors.xml dosyası Shimeji'nin her eylemi ne zaman yapacağını belirtir. Bu dosya hakkında daha fazla ayrıntı umarız
+ileride eklenir.
 
-Each type of Shimeji is configured through:
+settings.properties dosyası hangi Shimeji'lerin etkin olduğunu ve hangi pencerelerle etkileşime girebileceklerini
+belirtir. Bu ayarlar programın kendisi üzerinden değiştirilebilir.
 
-1. An image set. This is located in img/[NAME]. The image set must contain all image files specified in the actions
-   file.
-2. An actions file. Unless img/[NAME]/conf/actions.xml or conf/[NAME]/actions.xml exists, conf/actions.xml will be used.
-3. A behaviors file. Unless img/[NAME]/conf/behaviors.xml or conf/[NAME]/behaviors.xml exists, conf/behaviors.xml will
-   be used.
+Her Shimeji türü şunlarla yapılandırılır:
 
-When Shimeji-ee starts, one Shimeji for every image set in the img folder will be created. If you have too many image
-sets, a lot of your computer's memory will be used... so be careful.
+1. Bir görsel seti. Bu, img/[AD] altındadır. Görsel seti, actions dosyasında belirtilen tüm görsel dosyalarını
+   içermelidir.
+2. Bir actions dosyası. img/[AD]/conf/actions.xml veya conf/[AD]/actions.xml yoksa conf/actions.xml kullanılır.
+3. Bir behaviors dosyası. img/[AD]/conf/behaviors.xml veya conf/[AD]/behaviors.xml yoksa conf/behaviors.xml kullanılır.
 
-Shimeji-ee will ignore all the image sets that are in the img/unused folder, so you can hide image sets in there. There
-is also a tool, Image Set Chooser, that will let you select image sets at run time. It remembers previous options via
-the conf/settings.properties file. Don't choose too many at once.
+Shimeji-ee başladığında img klasöründeki her görsel seti için bir Shimeji oluşturulur. Çok fazla görsel setiniz varsa
+bilgisayarınızın belleği ciddi ölçüde kullanılır... yani dikkatli olun.
 
-The Image Set Chooser looks for the shime1.png image. If it's not found, no image set preview will be shown. Even if
-you're not using an image named shime1.png in your image set, you should include one for the Image Set Chooser's sake.
+Shimeji-ee img/unused klasöründeki tüm görsel setlerini yok sayar, böylece setleri orada saklayabilirsiniz. Çalışma
+anında görsel seti seçmenizi sağlayan Görsel Seti Seçici adlı bir araç da vardır. Önceki seçimleri
+conf/settings.properties dosyası üzerinden hatırlar. Aynı anda çok fazla set seçmeyin.
 
-Editing an existing configuration is fairly straightforward, but writing a brand-new configuration file is very
-time-consuming and requires a lot of trial and error. Hopefully someone will write a guide for it someday, but until
-then, you'll have to look at the existing conf files to figure it out. Basically, for every behavior, there must be a
-corresponding action. Actions and behaviors can be a sequence of other actions or behaviors.
+Görsel Seti Seçici shime1.png görselini arar. Bulunmazsa hiçbir görsel seti önizlemesi gösterilmez. Görsel setinizde
+shime1.png adlı bir görsel kullanmasanız bile Görsel Seti Seçici için bir tane eklemelisiniz.
 
-The following actions must be present for the actions.xml to be valid:
+Var olan bir yapılandırmayı düzenlemek oldukça kolaydır, ama sıfırdan yeni bir yapılandırma dosyası yazmak çok zaman
+alır ve çok sayıda deneme yanılma gerektirir. Umarız birileri bunun için bir rehber yazar; o zamana kadar mevcut conf
+dosyalarına bakarak çözmeniz gerekecek. Temel olarak her davranış için karşılık gelen bir eylem olmalıdır. Eylemler ve
+davranışlar, diğer eylem veya davranışların dizisi olabilir.
 
-* ChaseMouse
-* Fall
-* Dragged
-* Thrown
-
-The following behaviors must be present for the behaviors.xml to be valid:
+actions.xml dosyasının geçerli olması için aşağıdaki eylemler bulunmalıdır:
 
 * ChaseMouse
 * Fall
 * Dragged
 * Thrown
 
-The icon used for the system tray is img/icon.png.
+behaviors.xml dosyasının geçerli olması için aşağıdaki davranışlar bulunmalıdır:
 
-==== How to Quit ====
+* ChaseMouse
+* Fall
+* Dragged
+* Thrown
 
-Right-click the tray icon of Shimeji-ee, and select "Dismiss All".
+Sistem tepsisi için kullanılan simge img/icon.png dosyasıdır.
 
-==== How to Uninstall ====
+==== Nasıl Kapatılır ====
 
-Delete the unzipped folder.
+Shimeji-ee'nin tepsi simgesine sağ tıklayın ve "Tümünü Kaldır"ı seçin.
 
-==== Licensing ====
+==== Nasıl Kaldırılır ====
 
-Programmers may feel free to use the source. The Shimeji-ee source is under the New BSD license.
+Sıkıştırması açılmış klasörü silin.
 
-Shimeji by Yuki Yamada is licensed under the zlib/libpng license.
+==== Lisans ====
 
-==== Trouble Shooting ====
+Programcılar kaynağı serbestçe kullanabilir. Shimeji-ee kaynak kodu New BSD lisansı altındadır.
 
-For a tutorial on how to get Shimeji running, watch this video: https://www.youtube.com/watch?v=S7fPCGh5xxo
+Yuki Yamada'nın Shimeji'si zlib/libpng lisansı altındadır.
 
-You can also watch the FAQ if you encounter problems: https://www.youtube.com/watch?v=A1y9C1Vbn6Q
+==== Sorun Giderme ====
 
-You can also join Kilkakon's Discord server: https://discord.gg/dcJGAn3
+Shimeji'yi çalıştırmayı öğreten bir anlatım için bu videoyu izleyin: https://www.youtube.com/watch?v=S7fPCGh5xxo
 
-Shimeji-ee takes a LOT of time to start if you have a lot of image sets, so give it some time. Try moving all but one
-image set from the img folder to the img/unused folder to see if you have a memory problem.
+Sorun yaşarsanız SSS videosuna da bakabilirsiniz: https://www.youtube.com/watch?v=A1y9C1Vbn6Q
 
-If the Shimeji-ee icon appears, but no Shimeji appear:
+Kilkakon'un Discord sunucusuna da katılabilirsiniz: https://discord.gg/dcJGAn3
 
-1. Make sure you have the newest version of Shimeji-ee.
-2. Make sure you only have image set folders in your img directory.
-3. Make sure you have Java 25 or newer on your system.
-4. If you're somewhat computer savvy, you can try running Shimeji-ee from the command line. Navigate to the Shimeji-ee
-   directory and run this command: "C:\Program Files\Java\jdk-25\bin\java" -jar Shimeji-ee.jar
-5. Try checking the log (ShimejieeLogX.log) for errors. If you find a bug (which is very likely), report it on
-   Kilkakon's Discord server.
+Çok fazla görsel setiniz varsa Shimeji-ee'nin başlaması ÇOK uzun sürebilir, yani biraz zaman verin. Bellek sorunu olup
+olmadığını anlamak için img klasöründeki setlerin bir tanesi hariç hepsini img/unused klasörüne taşımayı deneyin.
+
+Shimeji-ee simgesi görünüyor ama hiç Shimeji görünmüyorsa:
+
+1. Shimeji-ee'nin en yeni sürümüne sahip olduğunuzdan emin olun.
+2. img dizininizde yalnızca görsel seti klasörleri olduğundan emin olun.
+3. Sisteminizde Java 25 veya üzeri olduğundan emin olun.
+4. Biraz bilgisayar bilginiz varsa Shimeji-ee'yi komut satırından çalıştırmayı deneyin. Shimeji-ee dizinine gidin ve şu
+   komutu çalıştırın: "C:\Program Files\Java\jdk-25\bin\java" -jar Shimeji-ee.jar
+5. Hatalar için günlüğe (ShimejieeLogX.log) bakmayı deneyin. Bir hata bulursanız (ki bulmanız çok muhtemel),
+   Kilkakon'un Discord sunucusunda bildirin.
